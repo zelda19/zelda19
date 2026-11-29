@@ -1,5 +1,5 @@
 
-# ceejay@archlinux:~$
+# ame@arch:~$
 
 ```console
 ❯ whoami
