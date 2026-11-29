@@ -60,13 +60,6 @@ Arch btw.
 
 ![Tools](https://skillicons.dev/icons?i=git,github,docker,bash,neovim,vscode)
 
-## ❯ ls ~/projects
-
-| Project | Description |
-|---|---|
-| [ame-email](https://github.com/zelda19/ame-email) | Recruitment email automation using Python, Flask and Gmail API |
-| ame-docs | Offline document digitization using OCR |
-
 ## ❯ cat currently_learning.txt
 
 ```text
