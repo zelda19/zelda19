@@ -1,44 +1,90 @@
 
-# Hi, I'm Cee Jay Maghanoy 👋
+# ceejay@archlinux:~$
 
-IT graduate · Linux enthusiast · Aspiring developer
+```console
+❯ whoami
 
-## About Me
+Name     : Cee Jay Maghanoy
+Education: BS Information Technology
+Role     : IT Graduate | Aspiring Developer
+Status   : Open to entry-level IT opportunities
+```
 
-- 🎓 **Education:** BS Information Technology
-- 🌐 **Networking:** Cisco networking and cybersecurity
-- 🖥️ **Systems:** Linux and Windows administration
-- 🔧 **IT Support:** Hardware and software troubleshooting
-- 💻 **Development:** Python, backend, and automation
-- 🎮 **Interests:** Game development and homelabbing
-- 💼 **Career:** Open to entry-level IT opportunities
+```console
+❯ cat about.txt
 
-<sub>Arch btw.</sub>
+Networking  : Cisco networking and cybersecurity
+Systems     : Linux and Windows administration
+IT Support  : Hardware and software troubleshooting
+Development : Python, backend, and automation
+Interests   : Game development and homelabbing
 
-## Tech Stack
+Arch btw.
+```
 
-**Operating Systems**
+## ❯ fastfetch
 
-<img src="https://skillicons.dev/icons?i=arch,windows" />
+```text
+        /\          ceejay@archlinux
+       /  \         ----------------------
+      /\   \        OS     : Arch Linux
+     /      \       Host   : ThinkPad T495
+    /   ,,   \      WM     : Niri
+   /   |  |   \     Shell  : Fish
+  /_-''    ''-_\    Editor : Neovim / VS Code
+```
 
-**Programming Languages**
+## ❯ ls ~/skills
 
-<img src="https://skillicons.dev/icons?i=python,c,java,js" />
+### Operating Systems
 
-**Web & Backend**
+![OS](https://skillicons.dev/icons?i=arch,linux,windows)
 
-<img src="https://skillicons.dev/icons?i=html,css,flask" />
+### Programming Languages
 
-**Databases**
+![Languages](https://skillicons.dev/icons?i=python,c,java,js)
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase" />
+### Web & Backend
 
-**App & Game Development**
+![Web](https://skillicons.dev/icons?i=html,css,flask)
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,godot" />
+### Databases
 
-**Tools**
+![Databases](https://skillicons.dev/icons?i=mysql,sqlite,firebase)
 
-<img src="https://skillicons.dev/icons?i=linux,docker,bash,git,github,vscode" />
+### App & Game Development
 
-<img src="https://streak-stats.demolab.com?user=zelda19&theme=github-dark&hide_border=true&ring=FABD2F&fire=FABD2F&currStreakLabel=FABD2F&currStreakNum=FABD2F" alt="GitHub Streak" />
+![Development](https://skillicons.dev/icons?i=flutter)
+
+### Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker,bash,neovim,vscode)
+
+## ❯ ls ~/projects
+
+| Project | Description |
+|---|---|
+| [ame-email](https://github.com/zelda19/ame-email) | Recruitment email automation using Python, Flask and Gmail API |
+| ame-docs | Offline document digitization using OCR |
+
+## ❯ cat currently_learning.txt
+
+```text
+[+] C programming
+[+] Python automation
+[+] Linux system administration
+[+] Game development
+[+] AI-assisted software development
+```
+
+## ❯ git activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=zelda19&theme=github-dark&hide_border=true&ring=FABD2F&fire=FABD2F&currStreakLabel=FABD2F&currStreakNum=FABD2F" alt="GitHub Streak"/>
+</p>
+
+---
+
+```console
+ceejay@archlinux ~ ❯ █
+```
