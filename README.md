@@ -14,7 +14,7 @@ Status   : Open to entry-level IT
 ❯ cat about.txt
 
 Networking  : Cisco networking and cybersecurity
-Systems     : Linux and Windows administration
+Systems     : Linux
 IT Support  : Hardware and software troubleshooting
 Development : Python, backend, and automation
 Interests   : Game development and homelabbing
