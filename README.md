@@ -7,7 +7,7 @@
 Name     : Cee Jay Maghanoy
 Education: BS Information Technology
 Role     : IT Graduate | Aspiring Developer
-Status   : Open to entry-level IT opportunities
+Status   : Open to entry-level IT 
 ```
 
 ```console
