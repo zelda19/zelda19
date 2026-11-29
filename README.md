@@ -79,5 +79,5 @@ Arch btw.
 ---
 
 ```console
-ceejay@archlinux ~ ❯ █
+ame@arch ~ ❯ █
 ```
