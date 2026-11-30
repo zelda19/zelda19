@@ -1,5 +1,6 @@
-
-# ame@arch:~$
+```console
+ame@arch:~$
+```
 
 ```console
 ❯ whoami
@@ -7,7 +8,7 @@
 Name     : Cee Jay Maghanoy
 Education: BS Information Technology
 Role     : IT Graduate | Aspiring Developer
-Status   : Open to entry-level IT 
+Status   : Open to entry-level IT roles
 ```
 
 ```console
@@ -42,7 +43,7 @@ Arch btw.
 
 ### Programming Languages
 
-![Languages](https://skillicons.dev/icons?i=python,c,java,js)
+![Languages](https://skillicons.dev/icons?i=python,dart,bash,js,c,java)
 
 ### Web & Backend
 
