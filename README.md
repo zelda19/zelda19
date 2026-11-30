@@ -75,6 +75,9 @@ Arch btw.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=zelda19&theme=github-dark&hide_border=true&ring=FABD2F&fire=FABD2F&currStreakLabel=FABD2F&currStreakNum=FABD2F" alt="GitHub Streak"/>
 </p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zelda19&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top Languages"/>
+</p>
 
 ---
 
