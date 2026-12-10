@@ -61,6 +61,16 @@ Arch btw.
 
 ![Tools](https://skillicons.dev/icons?i=git,github,docker,bash,neovim,vscode)
 
+### AI tools:
+
+![Claude Code](https://img.shields.io/badge/CLAUDE%20CODE-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Claude](https://img.shields.io/badge/CLAUDE-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/CHATGPT-10A37F?style=for-the-badge)
+![Codex](https://img.shields.io/badge/CODEX-000000?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/GEMINI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Cursor](https://img.shields.io/badge/CURSOR-000000?style=for-the-badge&logo=cursor&logoColor=white)
+
 ## ❯ cat currently_learning.txt
 
 ```text
