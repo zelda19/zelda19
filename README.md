@@ -67,7 +67,8 @@ Arch btw.
 ![ChatGPT](https://img.shields.io/badge/CHATGPT-10A37F?style=for-the-badge)
 ![Codex](https://img.shields.io/badge/CODEX-000000?style=for-the-badge)
 ![Gemini](https://img.shields.io/badge/GEMINI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Qwen](https://img.shields.io/badge/QWEN-615CED?style=for-the-badge&logo=alibabacloud&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OPENCODE-181717?style=for-the-badge)
 
 ## ❯ cat currently_learning.txt
 
