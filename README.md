@@ -43,7 +43,7 @@ Arch btw.
 
 ### Programming Languages
 
-![Languages](https://skillicons.dev/icons?i=python,kotlin,dart,bash,js,ts,c,java)
+![Languages](https://skillicons.dev/icons?i=python,dart,bash,js,ts,c,java)
 
 ### Web & Backend
 
