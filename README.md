@@ -86,6 +86,11 @@ Arch btw.
   <img src="https://streak-stats.demolab.com?user=zelda19&theme=github-dark&hide_border=true&ring=FABD2F&fire=FABD2F&currStreakLabel=FABD2F&currStreakNum=FABD2F" alt="GitHub Streak"/>
 </p>
 
+## ❯ cat links.txt
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-nu-snowy-61.vercel.app/)
+[![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/sillyame/)
+
 ---
 
 ```console
