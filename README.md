@@ -20,7 +20,7 @@ IT Support  : Hardware and software troubleshooting
 Development : Python, backend, and automation
 Interests   : Game development and homelabbing
 
-Arch btw.
+Arch btw
 ```
 
 ## ❯ fastfetch
