@@ -51,8 +51,7 @@ Arch btw
 
 ### Databases
 
-![Databases](https://skillicons.dev/icons?i=mysql,sqlite,firebase)
-
+![Databases](https://skillicons.dev/icons?i=mysql,sqlite,firebase,supabase)
 ### App & Game Development
 
 ![Development](https://skillicons.dev/icons?i=flutter,godot)
