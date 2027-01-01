@@ -72,7 +72,6 @@ Arch btw
 ## ❯ cat currently_learning.txt
 
 ```text
-[+] C programming
 [+] Python automation
 [+] Linux system administration
 [+] Game development
